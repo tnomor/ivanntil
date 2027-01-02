@@ -124,20 +124,7 @@
         padding: 14px 22px; border-radius: 999px; box-shadow: 0 4px 18px rgba(0,0,0,0.25);
       }
       @media (max-width: 700px) { .float-call { display: inline-block; } }
-      form.contact-form { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-top: 18px; }
-      form.contact-form label { display: block; font-weight: 600; font-size: 0.9rem; margin: 14px 0 4px; }
-      form.contact-form input, form.contact-form select, form.contact-form textarea {
-        width: 100%; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px;
-        font-family: inherit; font-size: 0.95rem; background: #fff; color: var(--text);
-      }
-      form.contact-form textarea { min-height: 110px; resize: vertical; }
-      form.contact-form button {
-        margin-top: 18px; background: var(--primary); color: #fff; border: none; cursor: pointer;
-        padding: 13px 28px; border-radius: 999px; font-weight: 700; font-size: 1rem;
-      }
-      form.contact-form button:hover { background: var(--primary-dark); }
-      .hp-field { position: absolute; left: -9999px; opacity: 0; height: 0; overflow: hidden; }
-      .form-note { margin-top: 12px; font-size: 0.85rem; color: var(--muted); }
+      
       .card.t-vent { border-top: 4px solid var(--primary); }
       .card.t-chauf { border-top: 4px solid var(--accent); }
       .card.t-elec { border-top: 4px solid var(--electric); }
@@ -163,11 +150,10 @@
       <p class="tagline">Rénovation, ventilation VMC, chauffage, plomberie et électricité pour vos bâtiments</p>
       <p class="zone-line">Gussignies · Hauts-de-France · toute la partie nord de la France, jusqu'à Paris</p>
       <a class="cta-top" href="#contact">Devis gratuit</a><br />
-      <!-- TODO : remplacer +33 6 XX XX XX XX par le numéro réel de Vincent -->
-      <a class="cta-call" href="tel:+336XXXXXXXX">📞 06 XX XX XX XX</a>
+      <a class="cta-call" href="tel:+33698150918">📞 06 98 15 09 18</a>
     </header>
 
-    <a class="float-call" href="tel:+336XXXXXXXX" aria-label="Appeler IVANNTIL">📞 Appeler</a>
+    <a class="float-call" href="tel:+33698150918" aria-label="Appeler IVANNTIL">📞 Appeler</a>
 
     <nav class="menu" aria-label="Navigation principale">
       <ul>
@@ -393,38 +379,20 @@
       <section id="contact" class="contact">
         <span class="kicker">Contact</span>
         <h2>Devis gratuit</h2>
-        <p class="lead">Décrivez votre projet : devis gratuit et sans engagement, réponse rapide.</p>
+        <p class="lead">Décrivez votre projet : devis gratuit et sans engagement, réponse rapide. Le plus simple est de nous appeler ou de nous écrire directement.</p>
         <p>
-          <!-- TODO : remplacer +33 6 XX XX XX XX par le numéro réel de Vincent -->
-          <a href="tel:+336XXXXXXXX">📞 06 XX XX XX XX</a>
+          <a href="tel:+33698150918">📞 06 98 15 09 18</a>
           <a href="mailto:vincent.ivanntil@gmail.com">✉️ vincent.ivanntil@gmail.com</a>
         </p>
-        <form class="contact-form" id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="entreprise">
-          <label for="f-nom">Votre nom</label>
-          <input id="f-nom" name="nom" type="text" autocomplete="name" required />
-          <label for="f-tel">Téléphone</label>
-          <input id="f-tel" name="tel" type="tel" autocomplete="tel" required />
-          <label for="f-email">Email</label>
-          <input id="f-email" name="email" type="email" autocomplete="email" required />
-          <label for="f-besoin">Votre besoin</label>
-          <select id="f-besoin" name="besoin">
-            <option>VMC / ventilation</option>
-            <option>Rénovation</option>
-            <option>Chauffage / sanitaire</option>
-            <option>Plomberie</option>
-            <option>Électricité</option>
-            <option>Entretien de bâtiments / contrat</option>
-            <option>Dépannage urgent</option>
-            <option>Autre</option>
-          </select>
-          <label for="f-msg">Décrivez votre projet</label>
-          <textarea id="f-msg" name="message" required></textarea>
-          <p class="hp-field" aria-hidden="true">
-            <label>Laissez ce champ vide<input type="text" name="entreprise" tabindex="-1" autocomplete="off" /></label>
+        <div class="card" style="padding:28px;">
+          <h3>Décrivez votre projet par email</h3>
+          <p>Cliquez sur le bouton ci-dessous : votre logiciel de messagerie s'ouvre avec un message pré-rempli.
+          Précisez votre nom, votre téléphone, votre commune et votre besoin (VMC, rénovation, chauffage, plomberie, électricité, entretien).</p>
+          <p style="margin-top:16px;">
+            <a class="cta-top" href="mailto:vincent.ivanntil@gmail.com?subject=Demande%20de%20devis%20-%20IVANNTIL&amp;body=Bonjour%2C%0A%0AJe%20souhaite%20un%20devis%20pour%20%3A%0A%0AMon%20nom%20%3A%0AMon%20t%C3%A9l%C3%A9phone%20%3A%0AMa%20commune%20%3A%0A%0ADescription%20du%20projet%20%3A%0A">Envoyer ma demande de devis</a>
           </p>
-          <button type="submit">Envoyer ma demande</button>
-          <p class="form-note" id="form-status">Votre demande part directement à IVANNTIL. Réponse rapide, devis gratuit.</p>
-        </form>
+          <p style="margin-top:14px;font-size:0.9rem;">Réponse rapide, devis gratuit et sans engagement.</p>
+        </div>
         <p style="margin-top:16px;color:var(--muted);font-size:0.9rem;">
           IVANNTIL SARL, 3 La Place, 59570 Gussignies (France).
         </p>
@@ -436,33 +404,16 @@
           <p><strong>Éditeur</strong> : IVANNTIL SARL au capital de 2 000 €, 3 La Place, 59570 Gussignies (France).</p>
           <p><strong>SIRET</strong> : 802 145 276 00019 · <strong>TVA intracommunautaire</strong> : FR 88 802145276.</p>
           <p><strong>Dirigeant</strong> : Vincent Sesniak. <strong>Contact</strong> : vincent.ivanntil@gmail.com.</p>
-          <p><strong>Hébergeur</strong> : Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis.</p>
+          <p><strong>Hébergeur</strong> : GitHub Pages (GitHub, Inc.), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
         </div>
       </section>
     </main>
     <footer>
-      <!-- TODO : remplacer par le numéro réel de Vincent -->
-      <p><a href="tel:+336XXXXXXXX" style="color:var(--primary-dark);font-weight:700;">📞 06 XX XX XX XX</a> · <a href="mailto:vincent.ivanntil@gmail.com" style="color:var(--primary-dark);">vincent.ivanntil@gmail.com</a></p>
+      <p><a href="tel:+33698150918" style="color:var(--primary-dark);font-weight:700;">📞 06 98 15 09 18</a> · <a href="mailto:vincent.ivanntil@gmail.com" style="color:var(--primary-dark);">vincent.ivanntil@gmail.com</a></p>
       <p style="margin-top:6px;">© <span id="year"></span> IVANNTIL, Gussignies (Nord). SIRET 802 145 276 00019.</p>
     </footer>
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
-      var f = document.getElementById("contact-form");
-      f.addEventListener("submit", function (e) {
-        e.preventDefault();
-        if (f.entreprise && f.entreprise.value) return; /* honeypot */
-        var data = new URLSearchParams(new FormData(f)).toString();
-        f.querySelector("button").disabled = true;
-        fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: data })
-          .then(function () {
-            f.reset();
-            document.getElementById("form-status").textContent = "✓ Merci ! Votre demande a bien été envoyée, nous vous répondons rapidement.";
-          })
-          .catch(function () {
-            document.getElementById("form-status").textContent = "✗ Erreur d'envoi. Vous pouvez nous écrire directement : vincent.ivanntil@gmail.com";
-          })
-          .finally(function () { f.querySelector("button").disabled = false; });
-      });
     </script>
   </body>
 </html>
