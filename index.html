@@ -3,417 +3,47 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="IVANNTIL : rénovation, ventilation VMC, chauffage, plomberie et électricité. Basée à Gussignies, intervention dans toute la partie nord de la France jusqu'à Paris. Devis gratuit." />
-    <title>IVANNTIL | Rénovation, VMC et entretien de bâtiments dans les Hauts-de-France</title>
+    <meta name="description" content="IVANNTIL, entreprise de rénovation, ventilation VMC, chauffage, plomberie et électricité à Gussignies (Nord). Devis gratuit : 06 98 15 09 18." />
+    <title>IVANNTIL | Rénovation, VMC, chauffage - Gussignies (59)</title>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="IVANNTIL" />
-    <meta property="og:title" content="IVANNTIL | Rénovation, VMC et entretien de bâtiments dans les Hauts-de-France" />
-    <meta property="og:description" content="Rénovation, ventilation VMC, chauffage, plomberie, électricité et entretien de bâtiments. Basée à Gussignies (59), intervention jusqu'à Paris. Devis gratuit." />
     <meta property="og:locale" content="fr_FR" />
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "IVANNTIL SARL",
-      "description": "Rénovation, ventilation VMC, chauffage, plomberie, électricité et entretien de bâtiments.",
-      "email": "vincent.ivanntil@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "3 La Place",
-        "postalCode": "59570",
-        "addressLocality": "Gussignies",
-        "addressCountry": "FR"
-      },
-      "areaServed": ["Nord", "Pas-de-Calais", "Aisne", "Somme", "Oise", "Île-de-France"],
-      "founder": "Vincent Sesniak",
-      "foundingDate": "2014-04-11",
-      "identifier": "SIRET 802 145 276 00019"
-    }
-    </script>
     <style>
-      :root {
-        --primary: #2f8ac6;
-        --primary-dark: #1d6da3;
-        --primary-deep: #14547f;
-        --accent: #f8b93f;
-        --electric: #6b3175;
-        --green: #2fa74a;
-        --logo-blue: #599ed0;
-        --bg: #f8fafc;
-        --card: #ffffff;
-        --text: #0f172a;
-        --muted: #64748b;
-        --border: #e2e8f0;
-      }
+      :root { --primary: #2f8ac6; --primary-deep: #14547f; --accent: #f8b93f; --text: #0f172a; --muted: #64748b; }
       * { box-sizing: border-box; margin: 0; padding: 0; }
-      html { scroll-behavior: smooth; }
-      body {
-        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-        background: var(--bg); color: var(--text); line-height: 1.65;
-      }
-      header {
-        background: #ffffff; color: var(--text); padding: 40px 24px 36px; text-align: center;
-        border-bottom: 4px solid var(--primary);
-      }
-      header img.logo, header svg.logo { max-width: 400px; width: 100%; height: auto; display: block; margin: 0 auto 14px; }
-      header h1 { font-size: 2.3rem; letter-spacing: 0.14em; font-weight: 800; color: #000; }
-      header .tagline { color: var(--primary-deep); margin-top: 10px; font-size: 1.1rem; max-width: 680px; margin-left: auto; margin-right: auto; }
-      header .zone-line { color: var(--muted); margin-top: 8px; font-size: 0.95rem; }
-      header .depts-line { color: var(--muted); margin-top: 6px; font-size: 0.9rem; }
-      header .depts-line b.vent { color: var(--primary); } header .depts-line b.chauf { color: var(--accent); }
-      header .depts-line b.elec { color: var(--electric); } header .depts-line b.renov { color: var(--green); }
-      .hero { max-width: 720px; width: 100%; margin: 26px auto 0; display: block; }
-      .cta-top {
-        display: inline-block; margin-top: 26px; background: var(--accent); color: #1c1917;
-        padding: 13px 28px; border-radius: 999px; text-decoration: none; font-weight: 700;
-        transition: transform 0.15s, box-shadow 0.15s; box-shadow: 0 4px 14px rgba(245,158,11,0.35);
-      }
-      .cta-top:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(245,158,11,0.45); }
-      nav.menu { background: rgba(255,255,255,0.95); backdrop-filter: blur(6px); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
-      nav.menu ul { list-style: none; display: flex; justify-content: center; gap: 2px; flex-wrap: wrap; max-width: 1000px; margin: 0 auto; padding: 8px 16px; }
-      nav.menu a { display: block; padding: 8px 14px; border-radius: 999px; color: var(--text); text-decoration: none; font-size: 0.93rem; font-weight: 500; }
-      nav.menu a:hover { background: #e0f2fe; color: var(--primary-dark); }
-      main { max-width: 1000px; margin: 0 auto; padding: 52px 24px; }
-      section { margin-bottom: 60px; scroll-margin-top: 70px; }
-      h2 { font-size: 1.55rem; margin-bottom: 8px; color: var(--primary-dark); }
-      h2 + p.lead { color: var(--muted); max-width: 760px; margin-bottom: 24px; }
-      h3 { font-size: 1.02rem; margin-bottom: 8px; }
-      .kicker { display: block; color: var(--accent); font-weight: 700; text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.08em; margin-bottom: 6px; }
-      .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
-      .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; box-shadow: 0 1px 4px rgba(15,23,42,0.05); }
-      .card p { color: var(--muted); font-size: 0.95rem; }
-      .card:hover { box-shadow: 0 6px 18px rgba(3,105,161,0.10); }
-      .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; align-items: start; }
-      ul.check { list-style: none; }
-      ul.check li { padding: 5px 0; color: var(--muted); }
-      ul.check li::before { content: "✓ "; color: var(--primary); font-weight: 800; }
-      .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 26px; }
-      .stat { background: linear-gradient(160deg,#e0f2fe,#f0f9ff); border: 1px solid #bae6fd; border-radius: 16px; padding: 20px; text-align: center; }
-      .stat b { display: block; font-size: 1.7rem; color: var(--primary-dark); }
-      .stat span { color: var(--muted); font-size: 0.88rem; }
-      .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 18px; }
-      .step { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; position: relative; }
-      .step .num { display: inline-flex; width: 34px; height: 34px; align-items: center; justify-content: center; background: var(--primary); color: #fff; border-radius: 50%; font-weight: 800; margin-bottom: 12px; }
-      .step p { color: var(--muted); font-size: 0.93rem; }
-      details { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; margin-bottom: 10px; }
-      details summary { cursor: pointer; font-weight: 600; }
-      details p { margin-top: 10px; color: var(--muted); font-size: 0.94rem; }
-      .zone-box { background: linear-gradient(150deg,var(--primary-deep),var(--primary-dark)); border-radius: 16px; color: #fff; padding: 28px; }
-      .zone-box h3 { color: #bae6fd; margin-bottom: 14px; font-size: 1.1rem; }
-      .depts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 8px; }
-      .dept { background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.18); border-radius: 12px; padding: 12px 14px; }
-      .dept b { display: block; font-size: 0.95rem; }
-      .dept span { font-size: 0.82rem; color: #bae6fd; }
-      .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; }
-      .gallery figure { background: var(--card); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; }
-      .gallery figcaption { padding: 12px 16px; font-size: 0.88rem; color: var(--muted); }
-      .contact a { display: inline-block; margin: 6px 12px 6px 0; color: var(--primary-dark); font-weight: 700; text-decoration: none; border-bottom: 3px solid var(--accent); }
-      .legal { font-size: 0.88rem; color: var(--muted); background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
-      .legal p { margin: 4px 0; }
-      footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 32px 24px; border-top: 1px solid var(--border); }
-      .badge { display: inline-block; background: #fef3c7; color: #92400e; border-radius: 999px; padding: 5px 14px; font-size: 0.8rem; font-weight: 700; margin-bottom: 14px; }
-      .phone-link { color: #fff; text-decoration: none; font-weight: 700; }
-      .cta-call {
-        display: inline-block; margin-top: 14px; background: var(--primary); color: #fff;
-        padding: 12px 26px; border-radius: 999px; text-decoration: none; font-weight: 700;
-      }
-      .cta-call:hover { background: var(--primary-dark); }
-      .float-call {
-        display: none; position: fixed; bottom: 18px; right: 18px; z-index: 50;
-        background: var(--accent); color: #1c1917; text-decoration: none; font-weight: 800;
-        padding: 14px 22px; border-radius: 999px; box-shadow: 0 4px 18px rgba(0,0,0,0.25);
-      }
-      @media (max-width: 700px) { .float-call { display: inline-block; } }
-      
-      .card.t-vent { border-top: 4px solid var(--primary); }
-      .card.t-chauf { border-top: 4px solid var(--accent); }
-      .card.t-elec { border-top: 4px solid var(--electric); }
-      .card.t-renov { border-top: 4px solid var(--green); }
-      .card.t-plomb { border-top: 4px solid var(--primary-dark); }
-      .card.t-entret { border-top: 4px solid var(--green); }
+      body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f8fafc; color: var(--text); min-height: 100vh; display: flex; align-items: center; justify-content: center; line-height: 1.6; padding: 24px; }
+      main { max-width: 640px; width: 100%; text-align: center; }
+      svg.logo { max-width: 340px; width: 100%; height: auto; margin-bottom: 26px; }
+      .tagline { font-size: 1.05rem; color: var(--primary-deep); margin-bottom: 8px; }
+      .zone { color: var(--muted); font-size: 0.95rem; margin-bottom: 30px; }
+      .contact { margin: 26px 0; }
+      .contact a { display: inline-block; margin: 8px 10px; padding: 13px 26px; border-radius: 999px; text-decoration: none; font-weight: 700; }
+      .call { background: var(--accent); color: #1c1917; box-shadow: 0 4px 14px rgba(245,158,11,0.35); }
+      .mail { background: var(--primary); color: #fff; }
+      .soon { display: inline-block; margin-top: 34px; background: #fef3c7; color: #92400e; border-radius: 999px; padding: 6px 16px; font-size: 0.85rem; font-weight: 700; }
+      footer { margin-top: 34px; font-size: 0.8rem; color: var(--muted); }
     </style>
   </head>
   <body>
-    <header>
-      <a href="#apropos" aria-label="IVANNTIL">
-        <svg class="logo" viewBox="0 0 449 109" role="img" aria-label="IVANNTIL : Ventilation, Chauffage, Électricité, Rénovation">
-          <path d="M334,19 L344,19 L312,51 L302,51 Z" fill="#599ed0"/>
-          <path d="M352,19 L362,19 L317,64 L307,64 Z" fill="#f9bc28"/>
-          <path d="M370,19 L380,19 L335,65 L325,65 Z" fill="#6b3175"/>
-          <path d="M388,19 L398,19 L353,64 L343,64 Z" fill="#2fa74a"/>
-          <text x="40" y="64" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="800" letter-spacing="1" fill="#1b1b1b">IVANNTIL</text>
-          <text x="40" y="86" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">
-            <tspan fill="#599ed0">Ventilation</tspan><tspan fill="#1b1b1b"> • </tspan><tspan fill="#f9bc28">Chauffage</tspan><tspan fill="#1b1b1b"> • </tspan><tspan fill="#6b3175">Électricité</tspan><tspan fill="#1b1b1b"> • </tspan><tspan fill="#2fa74a">Rénovation</tspan>
-          </text>
-        </svg>
-      </a>
-      <p class="tagline">Rénovation, ventilation VMC, chauffage, plomberie et électricité pour vos bâtiments</p>
-      <p class="zone-line">Gussignies · Hauts-de-France · toute la partie nord de la France, jusqu'à Paris</p>
-      <a class="cta-top" href="#contact">Devis gratuit</a><br />
-      <a class="cta-call" href="tel:+33698150918">📞 06 98 15 09 18</a>
-    </header>
-
-    <a class="float-call" href="tel:+33698150918" aria-label="Appeler IVANNTIL">📞 Appeler</a>
-
-    <nav class="menu" aria-label="Navigation principale">
-      <ul>
-        <li><a href="#apropos">À propos</a></li>
-        <li><a href="#ventilation">Ventilation</a></li>
-        <li><a href="#prestations">Prestations</a></li>
-        <li><a href="#zone">Zone d'intervention</a></li>
-        <li><a href="#methode">Méthode</a></li>
-        <li><a href="#realisations">Réalisations</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-
     <main>
-      <section id="apropos">
-        <span class="badge">Entreprise créée en 2014</span>
-        <h2>Une entreprise, tous vos travaux de bâtiment</h2>
-        <div class="grid-2" style="margin-top:20px;">
-          <div>
-            <p>
-              Basée à <strong>Gussignies (59)</strong>, IVANNTIL est dirigée par
-              <strong>Vincent Sesniak</strong> depuis 2014. Particuliers, communes, syndics ou
-              entreprises : nous diagnostiquons, installons, entretenons et dépannons vos
-              bâtiments, du petit dépannage au chantier complet.
-            </p>
-            <p style="margin-top:12px;">
-              Ventilation, chauffage, sanitaire, plomberie, électricité, rénovation, dépoussiérage
-              et nettoyage : <strong>un seul interlocuteur</strong> qui connaît votre bâtiment,
-              du premier devis à la maintenance annuelle.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Pourquoi nous faire confiance</h3>
-            <ul class="check">
-              <li>Plus de 10 ans d'expérience du terrain</li>
-              <li>Interlocuteur unique du devis à la fin de chantier</li>
-              <li>Chantiers planifiés et tenus dans les délais</li>
-              <li>Conseils adaptés à votre budget</li>
-              <li>Interventions dans toute la partie nord de la France</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section id="ventilation">
-        <span class="kicker">Spécialité</span>
-        <h2>Ventilation : l'air de vos bâtiments, notre métier</h2>
-        <p class="lead">
-          Un bâtiment mal ventilé accumule humidité, moisissures et polluants intérieurs.
-          Une ventilation bien dimensionnée et entretenue protège la santé des occupants
-          et le bâtiment lui-même.
-        </p>
-        <div class="stats">
-          <div class="stat"><b>×2 à ×5</b><span>plus de polluants à l'intérieur qu'à l'extérieur quand la ventilation est défaillante</span></div>
-          <div class="stat"><b>1 à 2 ×/an</b><span>nettoyage recommandé des bouches d'extraction</span></div>
-          <div class="stat"><b>2 à 4 ans</b><span>fréquence conseillée d'entretien des gaines et caissons</span></div>
-        </div>
-        <div class="cards">
-          <div class="card t-vent">
-            <h3>🌀 VMC simple flux</h3>
-            <p>Installation, remplacement, entretien : bouches d'extraction, caisson, réglage des débits dans les pièces humides (cuisine, salle de bains, WC).</p>
-          </div>
-          <div class="card t-vent">
-            <h3>♻️ VMC double flux</h3>
-            <p>Récupération de chaleur, air filtré et sain, économies de chauffage : la solution confort pour maison ou bâtiment rénové.</p>
-          </div>
-          <div class="card t-vent">
-            <h3>🧹 Dépoussiérage des réseaux</h3>
-            <p>Nettoyage des gaines, grilles et bouches : débits restaurés, air plus sain, caisson moins gourmand et moins bruyant.</p>
-          </div>
-          <div class="card t-elec">
-            <h3>🔍 Diagnostic &amp; dépannage</h3>
-            <p>VMC bruyante, odeurs, buée persistante, panne ? Mesure des débits, étanchéité des réseaux, réparation ou remplacement.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="prestations">
-        <span class="kicker">Services</span>
-        <h2>Toutes nos prestations</h2>
-        <p class="lead">Une offre complète pour ne multiplier ni les entreprises ni les interlocuteurs.</p>
-        <div class="cards">
-          <div class="card t-renov"><h3>🏠 Rénovation</h3><p>Rafraîchissement, mise aux normes et rénovation de pièces ou de bâtiments complets, coordination des corps de métier.</p></div>
-          <div class="card t-chauf"><h3>🔥 Chauffage &amp; sanitaire</h3><p>Installation et entretien des équipements de chauffage, production d'eau chaude, radiateurs et réseaux.</p></div>
-          <div class="card t-elec"><h3>⚡ Électricité</h3><p>Dépannage, mises aux normes, interventions ponctuelles et petits travaux électriques.</p></div>
-          <div class="card t-plomb"><h3>🔧 Plomberie</h3><p>Réparations, remplacements et installations sanitaires : robinetterie, évacuations, WC, douches.</p></div>
-          <div class="card t-entret"><h3>🧹 Entretien des bâtiments</h3><p>Contrats d'entretien et nettoyage pour communes, syndics, entreprises et particuliers.</p></div>
-          <div class="card t-chauf"><h3>🚛 Chantiers itinérants</h3><p>Grâce à notre expérience de l'entretien de bâtiments sur tout le territoire, nous nous déplaçons sur chantier dans le grand Nord, jusqu'à Paris.</p></div>
-        </div>
-      </section>
-
-      <section id="zone">
-        <span class="kicker">Couverture</span>
-        <h2>Zone d'intervention : tout le grand Nord, jusqu'à Paris</h2>
-        <div class="zone-box">
-          <h3>Départements couverts</h3>
-          <div class="depts">
-            <div class="dept"><b>Nord (59)</b><span>Siège : Gussignies, Avesnois, Valenciennes, Lille, Dunkerque</span></div>
-            <div class="dept"><b>Pas-de-Calais (62)</b><span>Arras, Béthune, Calais, Boulogne-sur-Mer</span></div>
-            <div class="dept"><b>Aisne (02)</b><span>Saint-Quentin, Laon, Soissons, Vervins</span></div>
-            <div class="dept"><b>Somme (80)</b><span>Amiens, Abbeville, Péronne</span></div>
-            <div class="dept"><b>Oise (60)</b><span>Beauvais, Compiègne, Creil, Chantilly</span></div>
-            <div class="dept"><b>Seine-Maritime &amp; Normandie</b><span>Rouen, Le Havre et axe Seine sur demande</span></div>
-            <div class="dept"><b>Aisne → Île-de-France</b><span>Corridor Compiegne&nbsp;→&nbsp;Paris pour chantiers planifiés</span></div>
-            <div class="dept"><b>Paris &amp; petite couronne</b><span>Paris (75), Hauts-de-Seine, Val-de-Marne, Seine-Saint-Denis</span></div>
-          </div>
-          <p style="margin-top:18px;color:#e0f2fe;font-size:0.92rem;">
-            Base à Gussignies, au carrefour du Nord, de l'Aisne et de la Belgique : intervention quotidienne
-            dans les Hauts-de-France, déplacements planifiés jusqu'à Paris et en Île-de-France pour les
-            chantiers de rénovation, de ventilation et d'entretien de bâtiments.
-          </p>
-        </div>
-        <div class="grid-2" style="margin-top:20px;">
-          <div class="card">
-            <h3>Bénéficiaires</h3>
-            <ul class="check">
-              <li>Particuliers : maisons et appartements</li>
-              <li>Communes et établissements publics</li>
-              <li>Syndics et copropriétés</li>
-              <li>Entreprises, commerces, tertiaire</li>
-            </ul>
-          </div>
-          <div class="card">
-            <h3>Comment se passe un déplacement lointain ?</h3>
-            <ul class="check">
-              <li>Visite et devis : sur site ou à distance selon le projet</li>
-              <li>Chantiers regroupés et planifiés par secteur</li>
-              <li>Devis détaillé incluant les frais de déplacement</li>
-              <li>Contrats d'entretien possibles avec passages groupés</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section id="methode">
-        <span class="kicker">Méthode</span>
-        <h2>Comment se passe une intervention</h2>
-        <div class="steps" style="margin-top:20px;">
-          <div class="step"><span class="num">1</span><h3>Contact et devis</h3><p>Vous décrivez votre besoin, nous visitons si nécessaire et vous recevez un devis clair et gratuit.</p></div>
-          <div class="step"><span class="num">2</span><h3>Diagnostic</h3><p>État des lieux technique : débits de ventilation, état des réseaux, matériel à prévoir.</p></div>
-          <div class="step"><span class="num">3</span><h3>Intervention</h3><p>Chantier planifié, matériel fourni, protection des lieux et nettoyage en fin de journée.</p></div>
-          <div class="step"><span class="num">4</span><h3>Suivi</h3><p>Vérification finale avec vous, conseils d'entretien, possibilité de contrat de maintenance.</p></div>
-        </div>
-      </section>
-
-      <section id="realisations">
-        <span class="kicker">Réalisations</span>
-        <h2>Quelques chantiers types</h2>
-        <p class="lead">Emplacements réservés aux photos réelles de chantiers : elles rassurent bien plus que toute illustration.</p>
-        <div class="gallery">
-          <figure>
-            <svg viewBox="0 0 300 180" width="100%" role="img" aria-label="Illustration : installation d'un caisson VMC en combles">
-              <rect width="300" height="180" fill="#e0f2fe"/>
-              <path d="M0 120 L150 40 L300 120" fill="none" stroke="#a16207" stroke-width="10" stroke-linecap="round"/>
-              <rect x="105" y="95" width="90" height="45" rx="8" fill="#ffffff" stroke="#0369a1" stroke-width="3"/>
-              <circle cx="128" cy="117" r="11" fill="none" stroke="#0369a1" stroke-width="3"/>
-              <path d="M128 108 L132 117 L124 117 Z" fill="#0369a1"/>
-              <path d="M195 100 Q240 90 245 60" fill="none" stroke="#0369a1" stroke-width="6" stroke-linecap="round"/>
-              <path d="M105 110 Q60 100 55 70" fill="none" stroke="#0369a1" stroke-width="6" stroke-linecap="round"/>
-              <text x="150" y="170" text-anchor="middle" font-size="12" fill="#64748b" font-family="system-ui">Caisson VMC en combles</text>
-            </svg>
-            <figcaption>Installation d'un caisson VMC simple flux dans les combles d'une maison de l'Avesnois.</figcaption>
-          </figure>
-          <figure>
-            <svg viewBox="0 0 300 180" width="100%" role="img" aria-label="Illustration : bouche d'extraction en cuisine">
-              <rect width="300" height="180" fill="#fef3c7"/>
-              <rect x="30" y="30" width="240" height="120" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="2"/>
-              <rect x="70" y="55" width="160" height="70" rx="35" fill="none" stroke="#b45309" stroke-width="4"/>
-              <g stroke="#b45309" stroke-width="3" opacity="0.35">
-                <path d="M110 70 h80 M110 90 h80 M110 110 h80"/>
-              </g>
-              <path d="M150 60 q-8 20 0 40" fill="none" stroke="#0369a1" stroke-width="3" stroke-dasharray="4 4"/>
-              <text x="150" y="170" text-anchor="middle" font-size="12" fill="#64748b" font-family="system-ui">Bouche d'extraction cuisine</text>
-            </svg>
-            <figcaption>Bouche d'extraction hygroréglable en cuisine : l'humidité est évacuée au bon débit.</figcaption>
-          </figure>
-          <figure>
-            <svg viewBox="0 0 300 180" width="100%" role="img" aria-label="Illustration : route du Nord vers Paris">
-              <rect width="300" height="180" fill="#f0fdf4"/>
-              <path d="M20 150 C90 100 210 80 280 40" fill="none" stroke="#15803d" stroke-width="7" stroke-linecap="round" stroke-dasharray="12 8"/>
-              <circle cx="20" cy="150" r="9" fill="#15803d"/>
-              <circle cx="280" cy="40" r="9" fill="#15803d"/>
-              <text x="30" y="172" font-size="11" fill="#166534" font-family="system-ui" font-weight="700">Gussignies</text>
-              <text x="248" y="24" font-size="11" fill="#166534" font-family="system-ui" font-weight="700">Paris</text>
-              <g fill="#7dd3fc" opacity="0.5"><circle cx="110" cy="105" r="3"/><circle cx="170" cy="90" r="3"/><circle cx="225" cy="62" r="3"/></g>
-              <text x="150" y="160" text-anchor="middle" font-size="12" fill="#64748b" font-family="system-ui">Chantiers itinérants : le grand Nord jusqu'à Paris</text>
-            </svg>
-            <figcaption>Déplacements planifiés sur tout le grand Nord, jusqu'à l'Île-de-France.</figcaption>
-            </figure>
-        </div>
-      </section>
-
-      <section id="faq">
-        <span class="kicker">FAQ</span>
-        <h2>Questions fréquentes</h2>
-        <details>
-          <summary>À quelle fréquence entretenir une VMC ?</summary>
-          <p>Les bouches d'extraction se nettoient 1 à 2 fois par an à l'eau savonneuse. Le caisson et les gaines méritent un entretien complet tous les 2 à 4 ans selon l'usage. Un caisson encrassé consomme plus, fait plus de bruit et extrait moins.</p>
-        </details>
-        <details>
-          <summary>Comment savoir si ma ventilation fonctionne mal ?</summary>
-          <p>Signes typiques : buée persistante sur les vitres, odeurs qui stagnent, moisissures en coins de murs ou derrière les meubles, caisson bruyant ou vibrant. Test simple : une feuille de papier plaquée contre une bouche d'extraction doit tenir collée.</p>
-        </details>
-        <details>
-          <summary>VMC simple flux ou double flux : que choisir ?</summary>
-          <p>Le simple flux extrait l'air vicié des pièces humides : économique, idéal en rénovation légère. Le double flux récupère la chaleur de l'air extrait : plus confortable et plus économe en chauffage, mais plus coûteux à installer. Nous diagnostiquons sur place avant de recommander.</p>
-        </details>
-        <details>
-          <summary>Intervenez-vous vraiment jusqu'à Paris ?</summary>
-          <p>Oui. La base est à Gussignies, dans les Hauts-de-France, où se font la plupart des interventions quotidiennes. Pour les chantiers planifiés (rénovation, ventilation, entretien de bâtiments), nous nous déplaçons dans toute la partie nord de la France, y compris l'Oise, la Seine-Maritime et l'Île-de-France. Les frais de déplacement figurent clairement au devis.</p>
-        </details>
-        <details>
-          <summary>Travaillez-vous avec les communes et les syndics ?</summary>
-          <p>Oui, l'entretien de bâtiments est une activité historique d'IVANNTIL : contrats d'entretien réguliers, nettoyage, dépoussiérage et maintenance préventive pour les bâtiments publics et copropriétés.</p>
-        </details>
-        <details>
-          <summary>Intervenez-vous en dépannage urgent ?</summary>
-          <p>Oui, pour les pannes de ventilation, fuites et problèmes sanitaires ou électriques courants, en priorité dans notre zone quotidienne des Hauts-de-France. Contactez-nous : nous planifions au plus vite selon l'urgence et notre planning.</p>
-        </details>
-      </section>
-
-      <section id="contact" class="contact">
-        <span class="kicker">Contact</span>
-        <h2>Devis gratuit</h2>
-        <p class="lead">Décrivez votre projet : devis gratuit et sans engagement, réponse rapide. Le plus simple est de nous appeler ou de nous écrire directement.</p>
-        <p>
-          <a href="tel:+33698150918">📞 06 98 15 09 18</a>
-          <a href="mailto:vincent.ivanntil@gmail.com">✉️ vincent.ivanntil@gmail.com</a>
-        </p>
-        <div class="card" style="padding:28px;">
-          <h3>Décrivez votre projet par email</h3>
-          <p>Cliquez sur le bouton ci-dessous : votre logiciel de messagerie s'ouvre avec un message pré-rempli.
-          Précisez votre nom, votre téléphone, votre commune et votre besoin (VMC, rénovation, chauffage, plomberie, électricité, entretien).</p>
-          <p style="margin-top:16px;">
-            <a class="cta-top" href="mailto:vincent.ivanntil@gmail.com?subject=Demande%20de%20devis%20-%20IVANNTIL&amp;body=Bonjour%2C%0A%0AJe%20souhaite%20un%20devis%20pour%20%3A%0A%0AMon%20nom%20%3A%0AMon%20t%C3%A9l%C3%A9phone%20%3A%0AMa%20commune%20%3A%0A%0ADescription%20du%20projet%20%3A%0A">Envoyer ma demande de devis</a>
-          </p>
-          <p style="margin-top:14px;font-size:0.9rem;">Réponse rapide, devis gratuit et sans engagement.</p>
-        </div>
-        <p style="margin-top:16px;color:var(--muted);font-size:0.9rem;">
-          IVANNTIL SARL, 3 La Place, 59570 Gussignies (France).
-        </p>
-      </section>
-
-      <section id="mentions">
-        <h2>Mentions légales</h2>
-        <div class="legal">
-          <p><strong>Éditeur</strong> : IVANNTIL SARL au capital de 2 000 €, 3 La Place, 59570 Gussignies (France).</p>
-          <p><strong>SIRET</strong> : 802 145 276 00019 · <strong>TVA intracommunautaire</strong> : FR 88 802145276.</p>
-          <p><strong>Dirigeant</strong> : Vincent Sesniak. <strong>Contact</strong> : vincent.ivanntil@gmail.com.</p>
-          <p><strong>Hébergeur</strong> : GitHub Pages (GitHub, Inc.), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
-        </div>
-      </section>
+      <svg class="logo" viewBox="0 0 449 109" role="img" aria-label="IVANNTIL : Ventilation, Chauffage, Électricité, Rénovation">
+        <path d="M334,19 L344,19 L312,51 L302,51 Z" fill="#599ed0"/>
+        <path d="M352,19 L362,19 L317,64 L307,64 Z" fill="#f9bc28"/>
+        <path d="M370,19 L380,19 L335,65 L325,65 Z" fill="#6b3175"/>
+        <path d="M388,19 L398,19 L353,64 L343,64 Z" fill="#2fa74a"/>
+        <text x="40" y="64" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="800" letter-spacing="1" fill="#1b1b1b">IVANNTIL</text>
+        <text x="40" y="86" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">
+          <tspan fill="#599ed0">Ventilation</tspan><tspan fill="#1b1b1b"> • </tspan><tspan fill="#f9bc28">Chauffage</tspan><tspan fill="#1b1b1b"> • </tspan><tspan fill="#6b3175">Électricité</tspan><tspan fill="#1b1b1b"> • </tspan><tspan fill="#2fa74a">Rénovation</tspan>
+        </text>
+      </svg>
+      <p class="tagline">Rénovation, ventilation VMC, chauffage, plomberie et électricité</p>
+      <p class="zone">Gussignies (59) · intervention dans les Hauts-de-France et jusqu'à Paris</p>
+      <div class="contact">
+        <a class="call" href="tel:+33698150918">📞 06 98 15 09 18</a>
+        <a class="mail" href="mailto:vincent.ivanntil@gmail.com?subject=Demande%20de%20devis%20-%20IVANNTIL">✉️ Devis gratuit</a>
+      </div>
+      <p class="soon">Site complet bientôt disponible</p>
+      <footer>IVANNTIL SARL · 3 La Place, 59570 Gussignies · SIRET 802 145 276 00019</footer>
     </main>
-    <footer>
-      <p><a href="tel:+33698150918" style="color:var(--primary-dark);font-weight:700;">📞 06 98 15 09 18</a> · <a href="mailto:vincent.ivanntil@gmail.com" style="color:var(--primary-dark);">vincent.ivanntil@gmail.com</a></p>
-      <p style="margin-top:6px;">© <span id="year"></span> IVANNTIL, Gussignies (Nord). SIRET 802 145 276 00019.</p>
-    </footer>
-    <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
   </body>
 </html>
